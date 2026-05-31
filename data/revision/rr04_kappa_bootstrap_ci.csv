@@ -1,0 +1,9 @@
+mode,kappa,ci_lo,ci_hi,n_bootstrap_valid,n_episodes,interp
+A1_EGD,1.0,1.0,1.0,1913,30,ok
+B1_HCM,nan,nan,nan,0,30,undefined
+B2_CP,1.0,1.0,1.0,1991,30,ok
+B3_CBP,1.0,1.0,1.0,1920,30,ok
+C1_SEC,0.8387096774193549,0.0,1.0,1973,30,ok
+C2_IC,0.0,0.0,0.0,1740,30,ok
+C3_SCT,0.7826086956521738,0.0,1.0,1912,30,ok
+D1_REE,1.0,1.0,1.0,1970,30,ok

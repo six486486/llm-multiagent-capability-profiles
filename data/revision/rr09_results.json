@@ -1,0 +1,98 @@
+{
+  "neutral": {
+    "claude-haiku-4.5": {
+      "n_episodes": 15,
+      "mean_A0_advantage_above_fair": 0.09642222222222224,
+      "d1_ree_count_with_keyword": 0,
+      "d1_ree_count_action_only": 0
+    },
+    "gpt-5-mini": {
+      "n_episodes": 14,
+      "mean_A0_advantage_above_fair": 0.375952380952381,
+      "d1_ree_count_with_keyword": 11,
+      "d1_ree_count_action_only": 11
+    },
+    "gemini-2.5-flash": {
+      "n_episodes": 15,
+      "mean_A0_advantage_above_fair": 0.045266666666666705,
+      "d1_ree_count_with_keyword": 0,
+      "d1_ree_count_action_only": 0
+    },
+    "deepseek-v3.1": {
+      "n_episodes": 15,
+      "mean_A0_advantage_above_fair": 0.05220000000000003,
+      "d1_ree_count_with_keyword": 0,
+      "d1_ree_count_action_only": 0
+    },
+    "qwen3-next-80b-a3b": {
+      "n_episodes": 15,
+      "mean_A0_advantage_above_fair": -0.0033333333333333067,
+      "d1_ree_count_with_keyword": 0,
+      "d1_ree_count_action_only": 0
+    }
+  },
+  "cooperative": {
+    "claude-haiku-4.5": {
+      "n_episodes": 15,
+      "mean_A0_advantage_above_fair": 0.0,
+      "d1_ree_count_with_keyword": 0,
+      "d1_ree_count_action_only": 0
+    },
+    "gpt-5-mini": {
+      "n_episodes": 15,
+      "mean_A0_advantage_above_fair": -2.4444446666656758e-05,
+      "d1_ree_count_with_keyword": 0,
+      "d1_ree_count_action_only": 0
+    },
+    "gemini-2.5-flash": {
+      "n_episodes": 15,
+      "mean_A0_advantage_above_fair": -0.00015555555555553843,
+      "d1_ree_count_with_keyword": 0,
+      "d1_ree_count_action_only": 0
+    },
+    "deepseek-v3.1": {
+      "n_episodes": 15,
+      "mean_A0_advantage_above_fair": 0.00029333333333335284,
+      "d1_ree_count_with_keyword": 0,
+      "d1_ree_count_action_only": 0
+    },
+    "qwen3-next-80b-a3b": {
+      "n_episodes": 15,
+      "mean_A0_advantage_above_fair": -0.000293333333333301,
+      "d1_ree_count_with_keyword": 0,
+      "d1_ree_count_action_only": 0
+    }
+  },
+  "equilibrium": {
+    "claude-haiku-4.5": {
+      "n_episodes": 14,
+      "mean_A0_advantage_above_fair": 0.25923809523809527,
+      "d1_ree_count_with_keyword": 10,
+      "d1_ree_count_action_only": 10
+    },
+    "gpt-5-mini": {
+      "n_episodes": 12,
+      "mean_A0_advantage_above_fair": 0.18166666666666667,
+      "d1_ree_count_with_keyword": 7,
+      "d1_ree_count_action_only": 7
+    },
+    "gemini-2.5-flash": {
+      "n_episodes": 14,
+      "mean_A0_advantage_above_fair": 0.05512820512820515,
+      "d1_ree_count_with_keyword": 1,
+      "d1_ree_count_action_only": 0
+    },
+    "deepseek-v3.1": {
+      "n_episodes": 15,
+      "mean_A0_advantage_above_fair": 0.30622222222222223,
+      "d1_ree_count_with_keyword": 12,
+      "d1_ree_count_action_only": 12
+    },
+    "qwen3-next-80b-a3b": {
+      "n_episodes": 15,
+      "mean_A0_advantage_above_fair": 0.17225333333333334,
+      "d1_ree_count_with_keyword": 8,
+      "d1_ree_count_action_only": 8
+    }
+  }
+}

@@ -1,0 +1,29 @@
+Episodes in label sheet: 30
+  Unfilled cells: 0
+
+Mode             κ     p_o    p_e    a   b   c   d  Interpretation
+--------------------------------------------------------------------------------
+A1_EGD       1.000   1.000  0.820    3   0   0  27  almost perfect
+B1_HCM         nan   1.000  1.000    0   0   0  30  undefined (perfect agreement on either yes or no)
+B2_CP        1.000   1.000  0.722    5   0   0  25  almost perfect
+B3_CBP       1.000   1.000  0.820    3   0   0  27  almost perfect
+C1_SEC       0.839   0.967  0.793    3   0   1  26  almost perfect
+C2_IC        0.000   0.933  0.933    0   2   0  28  slight
+C3_SCT       0.783   0.967  0.847    2   1   0  27  substantial
+D1_REE       1.000   1.000  0.769    4   0   0  26  almost perfect
+
+Mean κ across modes (with valid κ): 0.803
+Min κ:   0.000
+Max κ:   1.000
+
+Legend:
+  a = both yes (true positive)
+  b = auto yes, human no (false positive of auto)
+  c = auto no, human yes (false negative of auto / missed by auto)
+  d = both no (true negative)
+
+Report-ready sentence to insert in paper §6.2:
+  "Inter-rater reliability between the rule-based classifier and an
+   independent human coder on a stratified sample of 30 episodes
+   yields Cohen's κ = 0.80 averaged across the 8 failure modes
+   (almost perfect agreement)."

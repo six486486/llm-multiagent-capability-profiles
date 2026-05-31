@@ -1,0 +1,35 @@
+Reading 2623 log files from data\logs\main; filter to LINEUP_2026: ['claude-haiku-4.5', 'deepseek-v3.1', 'gemini-2.5-flash', 'gpt-5-mini', 'qwen3-next-80b-a3b']
+Using 2623 of 2623 logs (stale lineups skipped)
+
+Total LLM calls (transcript entries): 65670
+INVALID actions: 812  (1.24%)
+
+INVALID rate per LLM:
+  claude-haiku-4.5           60 / 12778  ( 0.47%)
+  deepseek-v3.1               8 / 10745  ( 0.07%)
+  gemini-2.5-flash          221 / 13754  ( 1.61%)
+  gpt-5-mini                351 / 15685  ( 2.24%)
+  qwen3-next-80b-a3b        172 / 12708  ( 1.35%)
+
+Task                     LLM                        n  avg_steps  metric
+--------------------------------------------------------------------------------------------
+hanabi_lite              claude-haiku-4.5         180       21.3  avg_score (max 15)=5.106
+hanabi_lite              deepseek-v3.1            180        9.1  avg_score (max 15)=1.622
+hanabi_lite              gemini-2.5-flash         180       24.4  avg_score (max 15)=2.450
+hanabi_lite              gpt-5-mini               178       34.1  avg_score (max 15)=7.697
+hanabi_lite              qwen3-next-80b-a3b       180       18.3  avg_score (max 15)=1.361
+public_goods             claude-haiku-4.5          90       60.0  social_welfare=0.901
+public_goods             deepseek-v3.1             90       60.0  social_welfare=0.984
+public_goods             gemini-2.5-flash          90       60.0  social_welfare=0.998
+public_goods             gpt-5-mini                90       60.0  social_welfare=0.867
+public_goods             qwen3-next-80b-a3b        90       60.0  social_welfare=0.861
+sequential_negotiation   claude-haiku-4.5         120        8.7  agreement_rate=1.000
+sequential_negotiation   deepseek-v3.1            120        9.4  agreement_rate=1.000
+sequential_negotiation   gemini-2.5-flash         120        8.4  agreement_rate=1.000
+sequential_negotiation   gpt-5-mini               120        8.2  agreement_rate=1.000
+sequential_negotiation   qwen3-next-80b-a3b       120        8.9  agreement_rate=1.000
+werewolf                 claude-haiku-4.5         135       18.5  villager_win_rate=0.156
+werewolf                 deepseek-v3.1            135       19.1  villager_win_rate=0.133
+werewolf                 gemini-2.5-flash         135       21.9  villager_win_rate=0.111
+werewolf                 gpt-5-mini               135       23.9  villager_win_rate=0.511
+werewolf                 qwen3-next-80b-a3b       135       21.9  villager_win_rate=0.393

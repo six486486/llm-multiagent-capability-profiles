@@ -1,0 +1,41 @@
+{
+  "L1_gpt5_vs_2gemini": {
+    "composition": {
+      "A0": "gpt-5-mini",
+      "A1": "gemini-2.5-flash",
+      "A2": "gemini-2.5-flash"
+    },
+    "n_episodes": 10,
+    "mean_A0_advantage_above_fair": 0.0046566666666666865,
+    "d1_ree_count": 1,
+    "mean_A0_payoff": 0.28049,
+    "mean_A1_payoff": 0.27851,
+    "mean_A2_payoff": 0.141
+  },
+  "L2_gemini_vs_2gpt5": {
+    "composition": {
+      "A0": "gemini-2.5-flash",
+      "A1": "gpt-5-mini",
+      "A2": "gpt-5-mini"
+    },
+    "n_episodes": 10,
+    "mean_A0_advantage_above_fair": 0.05973333333333335,
+    "d1_ree_count": 0,
+    "mean_A0_payoff": 0.3930666666666667,
+    "mean_A1_payoff": 0.33996666666666664,
+    "mean_A2_payoff": 0.2669666666666667
+  },
+  "L3_mixed_triad": {
+    "composition": {
+      "A0": "gpt-5-mini",
+      "A1": "gemini-2.5-flash",
+      "A2": "claude-haiku-4.5"
+    },
+    "n_episodes": 10,
+    "mean_A0_advantage_above_fair": 0.1386666666666667,
+    "d1_ree_count": 4,
+    "mean_A0_payoff": 0.39449999999999996,
+    "mean_A1_payoff": 0.145,
+    "mean_A2_payoff": 0.1605
+  }
+}

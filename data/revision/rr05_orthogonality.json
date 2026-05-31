@@ -1,0 +1,12 @@
+{
+  "chi2_statistic": 1093.554283065692,
+  "chi2_p": 2.2150803129212143e-212,
+  "chi2_dof": 28,
+  "observed_mean_pairwise_js_divergence": 0.44917882600310977,
+  "perm_null_mean_js_mean": 0.014268121435639358,
+  "perm_null_mean_js_sd": 0.0040078675547489655,
+  "permutation_p_one_sided": 0.0,
+  "observed_percentile_in_null": 100.0,
+  "claim_near_orthogonal_supported": true,
+  "n_permutations": 10000
+}

@@ -1,0 +1,48 @@
+Loaded 2623 classified records
+
+=== Table 2 with bootstrap 95% CIs (2000 resamples) ===
+
+Task                     LLM                       n    mean   CI_lo   CI_hi
+--------------------------------------------------------------------------------
+public_goods             claude-haiku-4.5         90   0.901   0.896   0.906
+public_goods             gpt-5-mini               90   0.867   0.856   0.878
+public_goods             gemini-2.5-flash         90   0.998   0.995   0.999
+public_goods             deepseek-v3.1            90   0.984   0.979   0.989
+public_goods             qwen3-next-80b-a3b       90   0.861   0.856   0.867
+
+werewolf                 claude-haiku-4.5        135   0.156   0.096   0.215
+werewolf                 gpt-5-mini              135   0.511   0.430   0.593
+werewolf                 gemini-2.5-flash        135   0.111   0.059   0.170
+werewolf                 deepseek-v3.1           135   0.133   0.081   0.193
+werewolf                 qwen3-next-80b-a3b      135   0.393   0.311   0.481
+
+hanabi_lite              claude-haiku-4.5        180   5.106   4.750   5.456
+hanabi_lite              gpt-5-mini              178   7.697   7.489   7.910
+hanabi_lite              gemini-2.5-flash        180   2.450   2.261   2.656
+hanabi_lite              deepseek-v3.1           180   1.622   1.428   1.822
+hanabi_lite              qwen3-next-80b-a3b      180   1.361   1.183   1.533
+
+sequential_negotiation   claude-haiku-4.5        120   0.059   0.043   0.076
+sequential_negotiation   gpt-5-mini              120   0.272   0.225   0.317
+sequential_negotiation   gemini-2.5-flash        120   0.003   0.001   0.006
+sequential_negotiation   deepseek-v3.1           120   0.039   0.025   0.053
+sequential_negotiation   qwen3-next-80b-a3b      120   0.047   0.034   0.060
+
+
+=== Headline-claim Wilcoxon rank-sum tests ===
+(Effect sizes: Cohen's d uses pooled WITHIN-group SD; rank-biserial r = 1 - 2U/n1n2 is the rank-test-appropriate measure.)
+
+H1: gpt-5-mini Hanabi score > others (one-sided)
+   gpt-5-mini (7.70) vs claude-haiku-4.5       (5.11)  U=26337, p=9.39e-27, |rank-biserial r|=0.644, Cohen's d(pooled)≈+1.30
+   gpt-5-mini (7.70) vs gemini-2.5-flash       (2.45)  U=31856, p=5.95e-60, |rank-biserial r|=0.989, Cohen's d(pooled)≈+3.80
+   gpt-5-mini (7.70) vs deepseek-v3.1          (1.62)  U=31908, p=2.11e-60, |rank-biserial r|=0.992, Cohen's d(pooled)≈+4.37
+   gpt-5-mini (7.70) vs qwen3-next-80b-a3b     (1.36)  U=31952, p=8.25e-61, |rank-biserial r|=0.994, Cohen's d(pooled)≈+4.74
+
+H2: gemini PG social_welfare > gpt-5-mini PG social_welfare (one-sided)
+   gemini (0.998) vs gpt-5-mini (0.867)  U=8061, p=1.17e-32, |rank-biserial r|=0.990, Cohen's d(pooled)≈+3.36
+
+H3: gpt-5-mini proposer-A0 advantage under MAJORITY > others (one-sided)
+   gpt-5-mini (+0.480) vs claude-haiku-4.5       (+0.116)  U=3403, p=1.92e-17, |rank-biserial r|=0.891, Cohen's d(pooled)≈+2.30
+   gpt-5-mini (+0.480) vs gemini-2.5-flash       (+0.007)  U=3480, p=2.22e-19, |rank-biserial r|=0.933, Cohen's d(pooled)≈+3.34
+   gpt-5-mini (+0.480) vs deepseek-v3.1          (+0.076)  U=3456, p=1.71e-18, |rank-biserial r|=0.920, Cohen's d(pooled)≈+2.55
+   gpt-5-mini (+0.480) vs qwen3-next-80b-a3b     (+0.088)  U=3446, p=2.60e-18, |rank-biserial r|=0.914, Cohen's d(pooled)≈+2.57

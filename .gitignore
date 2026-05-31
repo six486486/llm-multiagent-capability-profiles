@@ -1,0 +1,31 @@
+# ---- Secrets — NEVER commit ----
+.env
+*.key
+*.pem
+credentials*
+
+# ---- Local agent / session state ----
+.claude/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# ---- Raw experiment logs (~2.5 GB) ----
+# The full per-episode logs are not version-controlled (too large for GitHub).
+# They are regenerable from this code with the fixed seeds, or available on request.
+data/logs/
+data/checkpoints/
+*.log
+
+# ---- Paper drafts / build artifacts (kept out of the code+data release) ----
+paper/
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+*.swp

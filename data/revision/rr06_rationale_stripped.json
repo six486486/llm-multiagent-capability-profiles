@@ -1,0 +1,23 @@
+{
+  "A1_EGD_action_only": {
+    "claude-haiku-4.5": 7,
+    "gpt-5-mini": 89,
+    "qwen3-next-80b-a3b": 1,
+    "deepseek-v3.1": 5,
+    "gemini-2.5-flash": 2
+  },
+  "A1_EGD_total_action_only": 104,
+  "D1_REE_action_only": {
+    "gpt-5-mini": 59,
+    "claude-haiku-4.5": 4
+  },
+  "D1_REE_total_action_only": 63,
+  "strategic_keyword_use_rate_in_rationales": {
+    "claude-haiku-4.5": 0.41523809523809524,
+    "gpt-5-mini": 0.17782026768642448,
+    "gemini-2.5-flash": 0.10666666666666667,
+    "deepseek-v3.1": 0.23238095238095238,
+    "qwen3-next-80b-a3b": 0.4057142857142857
+  },
+  "interpretation": "If gpt-5-mini share of A1/D1 collapses without keyword trigger, the §6.3 fingerprint claim for those modes is vocabulary-correlated."
+}
